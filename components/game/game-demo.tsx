@@ -303,9 +303,14 @@ export function GameDemo() {
             </Button>
           </div>
           
-          <p className="text-xs text-muted-foreground">
-            For multiplayer, deploy with PartyKit
-          </p>
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => window.location.href = "/"}
+            className="text-xs text-muted-foreground hover:text-foreground"
+          >
+            Back to Menu
+          </Button>
         </div>
       </div>
     )
