@@ -1,30 +1,37 @@
-# PostgREST error
+# Mafia AI
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+> A multiplayer social deduction game where one player is secretly an AI — can you figure out who it is?
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/alanmaizons-projects/v0-mafia-ai)
+[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://v0-mafia-ai-two.vercel.app/)
 [![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/GwYor1Cmjd6)
 
-## Overview
+## Play Now
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+**[https://v0-mafia-ai-two.vercel.app/](https://v0-mafia-ai-two.vercel.app/)**
 
-## Deployment
-
-Your project is live at:
-
-**[https://vercel.com/alanmaizons-projects/v0-mafia-ai](https://vercel.com/alanmaizons-projects/v0-mafia-ai)**
-
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.app/chat/GwYor1Cmjd6](https://v0.app/chat/GwYor1Cmjd6)**
+![QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://v0-mafia-ai-two.vercel.app/)
 
 ## How It Works
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+1. **Create or join a room** — 2-5 human players plus one secret AI
+2. **Answer questions** each round — the AI uses Gemini to blend in
+3. **Vote** on who you think is the AI — guess wrong and it survives another round
+4. **Win** by identifying the AI before it's too late
+
+## Tech Stack
+
+- **Frontend:** Next.js, React, Tailwind CSS, Radix UI
+- **Backend:** Next.js API Routes, Google Gemini AI
+- **Database:** Supabase (PostgreSQL)
+- **Deployment:** Vercel
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Build with v0
+
+Remix this project: **[v0.app/chat/GwYor1Cmjd6](https://v0.app/chat/GwYor1Cmjd6)**
