@@ -33,5 +33,3 @@ npm run dev
 ```
 
 ## Build with v0
-
-Remix this project: **[v0.app/chat/GwYor1Cmjd6](https://v0.app/chat/GwYor1Cmjd6)**
